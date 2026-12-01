@@ -1,0 +1,6 @@
+{
+  "name": "DriveTrack Solutions",
+  "description": "AIS-140 GPS Vehicle Tracking, Fleet Management, Fitment Certificate & Dealer Operations Platform — आपकी गाड़ी, हमारी जिम्मेदारी!",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
